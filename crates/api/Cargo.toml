@@ -1,0 +1,21 @@
+[package]
+name    = "api"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+domain      = { workspace = true }
+application = { workspace = true }
+app_cache   = { workspace = true }
+messaging   = { workspace = true }
+actix-web   = { workspace = true }
+serde       = { workspace = true }
+serde_json  = { workspace = true }
+uuid        = { workspace = true }
+chrono      = { workspace = true }
+anyhow      = { workspace = true }
+thiserror   = { workspace = true }
+tracing     = { workspace = true }
+tokio       = { workspace = true }
+futures     = { workspace = true }
+bytes       = { workspace = true }

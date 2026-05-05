@@ -1,0 +1,23 @@
+[package]
+name    = "server"
+version.workspace = true
+edition.workspace = true
+
+[[bin]]
+name = "server"
+path = "src/main.rs"
+
+[dependencies]
+domain      = { workspace = true }
+application = { workspace = true }
+app_config  = { workspace = true }
+telemetry   = { workspace = true }
+db          = { workspace = true }
+app_cache   = { workspace = true }
+messaging   = { workspace = true }
+api         = { workspace = true }
+ws          = { workspace = true }
+actix-web   = { workspace = true }
+tokio       = { workspace = true }
+anyhow      = { workspace = true }
+tracing     = { workspace = true }

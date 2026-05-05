@@ -1,0 +1,13 @@
+[package]
+name    = "messaging"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+async-nats = { workspace = true }
+serde      = { workspace = true }
+serde_json = { workspace = true }
+anyhow     = { workspace = true }
+tokio      = { workspace = true }
+futures    = { workspace = true }
+tracing    = { workspace = true }
